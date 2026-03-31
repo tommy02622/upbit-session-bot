@@ -1,0 +1,16 @@
+.env
+.env.local
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+state.json
+status.json
+trade_log.csv
+runtime.log
+bot_command.json
+switch_after_flat.log
+
+.vscode/
+.idea/
