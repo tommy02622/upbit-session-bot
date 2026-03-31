@@ -1,5 +1,6 @@
 # Upbit Session Bot
-<img width="1177" height="1350" alt="image" src="https://github.com/user-attachments/assets/5926c599-1c27-450e-a783-d186b9ef2233" />
+<img width="1235" height="1217" alt="image" src="https://github.com/user-attachments/assets/83661ca4-ae1f-40e6-bcc0-94fa0c591c5f" />
+
 
 업비트 `KRW` 마켓용 로컬 세션 자동매매 봇입니다.  
 화면이 없는 `Python` 봇과, 브라우저에서 상태를 확인하고 시작/종료할 수 있는 로컬 대시보드로 구성되어 있습니다.
