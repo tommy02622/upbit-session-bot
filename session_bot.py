@@ -180,11 +180,11 @@ def compute_rsi_series(series, period: int):
 
 def fetch_market_context(config: SessionConfig) -> Dict[str, Any]:
     df = pyupbit.get_ohlcv(config.ticker, interval=config.interval, count=config.candle_count)
-    if df is None or len(df) < max(config.slow_ma + 2, config.rsi_period + 2, config.volume_ma_period + 2):
+    if df is None or len(df) < max(config.slow_ma + 2, config.rsi_period + 2):
         raise ValueError("Not enough OHLCV data to build signal.")
 
     completed = df.iloc[:-1].copy()
-    if len(completed) < max(config.slow_ma + 1, config.rsi_period + 1, config.volume_ma_period + 1):
+    if len(completed) < max(config.slow_ma + 1, config.rsi_period + 1):
         raise ValueError("Not enough completed candles.")
 
     current_price = get_current_price(config.ticker)
